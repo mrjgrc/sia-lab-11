@@ -1,0 +1,78 @@
+/* General Layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a; /* Dark theme */
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    background: #2d2d2d;
+    padding: 20px;
+    border-radius: 12px;
+    height: fit-content;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.sidebar h3 {
+    border-bottom: 2px solid #e91e63;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Replace your .movie-card and related styles with this */
+
+body {
+    background-color: #0f0f0f; /* Pitch black for depth */
+}
+
+.wrapper {
+    grid-template-columns: 240px 1fr; /* Slimmer sidebar */
+}
+
+.movie-card {
+    background: #181818;
+    flex-direction: column; /* Stack poster on top of text */
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border-radius: 8px;
+}
+
+.movie-poster {
+    width: 100%;
+    height: 350px;
+    transition: filter 0.3s ease;
+}
+
+.movie-card:hover .movie-poster {
+    filter: brightness(1.2);
+}
+
+.movie-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff; /* White title for clean look */
+}
+
+/* Button style for Algolia widgets */
+.ais-SearchBox-input {
+    border-radius: 25px !important;
+    padding: 12px 20px !important;
+    border: 2px solid #333 !important;
+}
+
+.ais-SearchBox-input:focus {
+    border-color: #e91e63 !important;
+    outline: none;
+}
